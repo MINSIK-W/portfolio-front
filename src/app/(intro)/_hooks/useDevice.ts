@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { deviceFor } from "@/features/intro/lib/deviceFor";
+import { deviceFor } from "@/app/(intro)/_lib/deviceFor";
 
 type Device = ReturnType<typeof deviceFor>;
 
