@@ -1,11 +1,11 @@
 interface WallPartProps {
-  left: number;
-  right: number;
-  bottom: number;
-  top: number;
+  minX: number;
+  maxX: number;
+  minY: number;
+  maxY: number;
 }
 
-const WallParts = ({ left, right, bottom, top }: WallPartProps) => {
+const WallParts = ({ minX, maxX, minY, maxY }: WallPartProps) => {
   return <mesh></mesh>;
 };
 
