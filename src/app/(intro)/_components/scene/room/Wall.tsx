@@ -1,3 +1,5 @@
+import {FLOOR_Y} from "@/app/(intro)/_config/dimensions";
+
 interface WallPartProps {
   minX: number;
   maxX: number;
@@ -19,6 +21,13 @@ const WallParts = ({ minX, maxX, minY, maxY }: WallPartProps) => {
 
 export default function Wall() {
   return <group>
-    <WallParts minX={-5} maxX={5} minY={0} maxY={5} />
+    {/*왼쪽 벽*/}
+    <WallParts minX={-60} maxX={-12.925} minY={FLOOR_Y} maxY={16} />
+    {/*오른쪽 벽*/}
+    <WallParts minX={-3.9} maxX={60} minY={FLOOR_Y} maxY={16} />
+    {/*위쪽 벽*/}
+    <WallParts minX={-12.925} maxX={-3.9} minY={11.723} maxY={16} />
+    {/*아래쪽 벽*/}
+    <WallParts minX={-12.925} maxX={-3.9} minY={FLOOR_Y} maxY={3.6} />
   </group>;
 }
